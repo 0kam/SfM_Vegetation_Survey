@@ -9,8 +9,12 @@ wheels/
 # Virtual environments
 .venv
 
-# Data files
+# Result files
 result/
-data/
+
+# Data files
+data/*
+!README.md
+!settings_example.toml
 3d_test
 
