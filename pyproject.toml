@@ -1,0 +1,20 @@
+[project]
+name = "sfm-vegetation-survey"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ezdxf>=1.4.2",
+    "ffmpeg-python>=0.2.0",
+    "gopro-overlay>=0.19.0",
+    "laspy>=2.6.1",
+    "laszip>=0.2.3",
+    "lazrs>=0.7.0",
+    "mapillary-tools>=0.13.3",
+    "open3d>=0.19.0",
+    "opencv-python>=4.12.0.88",
+    "pandas>=2.3.1",
+    "rasterio>=1.4.3",
+    "tqdm>=4.67.1",
+]
